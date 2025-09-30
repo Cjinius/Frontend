@@ -227,7 +227,7 @@ if (products.length === 0) {
             name: "Banana Bread",
             description: "Moist banana bread with walnuts",
             price: 120.00,
-            image: "MSL-1511453-vegan-banana-bread-3x2-52f60a63082147059df51459a98bbae6.jpg",
+            image: "https://www.marthastewart.com/thmb/irpFSo-hGcKsW9AtP4ke5vJruGE=/1500x0/filters:no_upscale():max_bytes(150000):strip_icc()/MSL-1511453-vegan-banana-bread-3x2-52f60a63082147059df51459a98bbae6.jpg",
             fallback: "🍌🍞",
             category: "bakery",
             vendor: { name: "Baker's Delight" },
@@ -954,3 +954,4 @@ style.textContent = `
     }
 `;
 document.head.appendChild(style);
+
